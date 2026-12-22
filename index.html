@@ -13,6 +13,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Sarabun,'Noto
 header{background:var(--head);color:#fff;border-bottom:4px solid var(--tgt);padding:22px 16px}
 header>div,main{max-width:1280px;margin:auto}
 h1{font-size:clamp(25px,4vw,34px);line-height:1.2;margin:0 0 4px}header p{margin:0;font-size:15px}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.nav a{color:#fff;text-decoration:none;border:1px solid #ffffff8c;border-radius:8px;min-height:44px;padding:8px 14px;display:flex;align-items:center}.nav a:hover{background:#ffffff26}.nav a[aria-current]{background:#fff;color:#1E3A8A;border-color:#fff;font-weight:700}
 main{padding:16px}
 .stats{display:flex;flex-wrap:wrap;gap:4px 28px;margin:0 0 12px;padding:0;list-style:none;font-size:15px;color:var(--ink2)}
 .stats b{font-size:24px;color:var(--blue);margin-right:5px}
@@ -40,7 +41,7 @@ svg text{font-family:inherit;font-size:12px;fill:var(--ink2)}svg .v{fill:var(--i
 footer{text-align:center;font-size:14px;color:var(--ink2);padding:28px 16px}
 @media print{.tools{display:none}body{background:#fff}.grid{grid-template-columns:repeat(3,1fr)}}
 </style></head><body>
-<header><div><h1>กราฟตัวบ่งชี้ EdPEx ปี พ.ศ. 2566–2569</h1><p>คณะศิลปศาสตร์และวิทยาศาสตร์ มหาวิทยาลัยราชภัฏร้อยเอ็ด · ข้อมูล ณ 22 ธ.ค. 2569</p></div></header>
+<header><div><nav class="nav" aria-label="หน้าในเว็บนี้"><a href="./" aria-current="page">กราฟตัวบ่งชี้ EdPEx</a><a href="direction/">การรับรู้ทิศทาง FLAS</a><a href="ita/">ผล ITA มหาวิทยาลัย</a></nav><h1>กราฟตัวบ่งชี้ EdPEx ปี พ.ศ. 2566–2569</h1><p>คณะศิลปศาสตร์และวิทยาศาสตร์ มหาวิทยาลัยราชภัฏร้อยเอ็ด · ข้อมูล ณ 22 ธ.ค. 2569</p></div></header>
 <main>
 <ul class="stats" id="stats"></ul>
 <div class="tools">
